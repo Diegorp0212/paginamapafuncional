@@ -1,6 +1,6 @@
 // ── CONFIGURACIÓN ────────────────────────────
 const SUPABASE_URL = "https://qvlutkatgviojyewnmmp.supabase.co";
-const SUPABASE_KEY = "sb_publishable_TM_c9xyk0DdHtwCQo8gJnw_uN8ykkXA";
+const SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InF2bHV0a2F0Z3Zpb2p5ZXdubW1wIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzY3OTU4OTksImV4cCI6MjA5MjM3MTg5OX0.Z5lunJzoiOgl_emCKoNGhN6RWW8bIN5JCgm2FImyNCo";
 const TABLA = "Lugares";
 
 // ── SUPABASE ─────────────────────────────────
